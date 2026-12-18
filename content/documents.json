@@ -34,7 +34,7 @@
     "slug": "dodatok-1-2009",
     "status": "published",
     "title": "Dodatok č. 1 k nájomnej zmluve",
-    "date": "2009-04-29",
+    "date": "2009-04-27",
     "category": "zmluva",
     "summary": "Prvý dodatok k nájomnej zmluve. Okrem iného upravil povinnosť nájomcu pravidelne preukazovať preinvestované sumy a upravil prílohu s harmonogramom investícií. V zverejnenom súbore so zmluvou začína na strane 59.",
     "issuer": "Mesto Banská Bystrica / AQUALAND Slovakia s.r.o.",
@@ -42,7 +42,8 @@
     "keyFindings": [
       "Čl. III ods. 4: nájomca sa zaväzuje vždy k poslednému dňu polroka predložiť položkovitý rozpočet preinvestovanej čiastky, a to do 30 dní od konca daného polroka.",
       "Mesto má právo predložené rozpočty skontrolovať.",
-      "Podľa právneho stanoviska PF UK je dodatok v rozsahu Prílohy č. 1 absolútne neplatný, pretože ho neschválilo mestské zastupiteľstvo."
+      "Podľa právneho stanoviska PF UK je dodatok v rozsahu Prílohy č. 1 absolútne neplatný, pretože ho neschválilo mestské zastupiteľstvo.",
+      "Dodatok č. 3 uvádza pri tomto dodatku dátum 29. 4. 2009, interná správa mesta aj žiadosť advokátskej kancelárie však zhodne uvádzajú 27. 4. 2009. Držíme sa údaja 27. 4. 2009."
     ],
     "sourceUrl": "",
     "sources": [
@@ -51,8 +52,8 @@
         "documentId": "doc-pravne-stanovisko-2022"
       },
       {
-        "label": "Dátum uzatvorenia podľa čl. I ods. 1 dodatku č. 3 k nájomnej zmluve",
-        "documentId": "doc-dodatok-3"
+        "label": "Informatívna správa mesta o stave plnenia nájomných zmlúv (19. 2. 2015) uvádza dátum podpisu 27. 4. 2009",
+        "documentId": "doc-infoziadost-2026"
       }
     ]
   },
